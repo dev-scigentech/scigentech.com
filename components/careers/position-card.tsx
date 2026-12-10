@@ -73,6 +73,8 @@ export function PositionCard({ position }: { position: Position }) {
           <DetailList title="Requirements" items={position.requirements} />
           <DetailList title="Nice to have" items={position.niceToHave} />
 
+          {isActive && <p className="text-sm leading-relaxed text-muted-foreground">{project.fundingSentence}</p>}
+
           {isActive && position.code && (
             <div className="flex flex-col gap-2">
               <a

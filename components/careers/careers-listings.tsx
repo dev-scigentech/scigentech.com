@@ -53,7 +53,7 @@ export function CareersListings() {
         })}
       </div>
 
-      <section aria-labelledby="active-positions" className="flex flex-col gap-8">
+      <section aria-labelledby="active-positions" className="flex flex-col gap-6">
         <h2 id="active-positions" className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">
           Active Positions
         </h2>
